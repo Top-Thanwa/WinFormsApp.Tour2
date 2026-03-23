@@ -55,7 +55,6 @@
             btnDelete = new Button();
             btnClear = new Button();
             label10 = new Label();
-            btnSearch = new Button();
             txtSearch = new TextBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvBooking).BeginInit();
@@ -63,7 +62,7 @@
             // 
             // txtBookingID
             // 
-            txtBookingID.Location = new Point(58, 43);
+            txtBookingID.Location = new Point(82, 108);
             txtBookingID.Name = "txtBookingID";
             txtBookingID.ReadOnly = true;
             txtBookingID.Size = new Size(113, 31);
@@ -72,7 +71,7 @@
             // cboPackage
             // 
             cboPackage.FormattingEnabled = true;
-            cboPackage.Location = new Point(205, 43);
+            cboPackage.Location = new Point(229, 108);
             cboPackage.Name = "cboPackage";
             cboPackage.Size = new Size(121, 33);
             cboPackage.TabIndex = 1;
@@ -80,35 +79,35 @@
             // 
             // txtNameTH
             // 
-            txtNameTH.Location = new Point(58, 106);
+            txtNameTH.Location = new Point(82, 171);
             txtNameTH.Name = "txtNameTH";
             txtNameTH.Size = new Size(385, 31);
             txtNameTH.TabIndex = 2;
             // 
             // txtNameEN
             // 
-            txtNameEN.Location = new Point(58, 168);
+            txtNameEN.Location = new Point(82, 233);
             txtNameEN.Name = "txtNameEN";
             txtNameEN.Size = new Size(385, 31);
             txtNameEN.TabIndex = 3;
             // 
             // txtPassport
             // 
-            txtPassport.Location = new Point(484, 106);
+            txtPassport.Location = new Point(503, 171);
             txtPassport.Name = "txtPassport";
             txtPassport.Size = new Size(238, 31);
             txtPassport.TabIndex = 4;
             // 
             // txtPhone
             // 
-            txtPhone.Location = new Point(484, 168);
+            txtPhone.Location = new Point(503, 233);
             txtPhone.Name = "txtPhone";
             txtPhone.Size = new Size(238, 31);
             txtPhone.TabIndex = 5;
             // 
             // txtEmail
             // 
-            txtEmail.Location = new Point(58, 230);
+            txtEmail.Location = new Point(82, 295);
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(465, 31);
             txtEmail.TabIndex = 6;
@@ -142,7 +141,7 @@
             // 
             groupBox1.Controls.Add(rdoSingle);
             groupBox1.Controls.Add(rdoDouble);
-            groupBox1.Location = new Point(783, 72);
+            groupBox1.Location = new Point(761, 143);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(171, 120);
             groupBox1.TabIndex = 9;
@@ -152,7 +151,7 @@
             // cboTravelerType
             // 
             cboTravelerType.FormattingEnabled = true;
-            cboTravelerType.Location = new Point(571, 230);
+            cboTravelerType.Location = new Point(590, 295);
             cboTravelerType.Name = "cboTravelerType";
             cboTravelerType.Size = new Size(151, 33);
             cboTravelerType.TabIndex = 10;
@@ -160,7 +159,7 @@
             // 
             // txtPrice
             // 
-            txtPrice.Location = new Point(783, 232);
+            txtPrice.Location = new Point(761, 297);
             txtPrice.Name = "txtPrice";
             txtPrice.ReadOnly = true;
             txtPrice.Size = new Size(210, 31);
@@ -169,7 +168,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(192, 15);
+            label2.Location = new Point(216, 80);
             label2.Name = "label2";
             label2.Size = new Size(101, 25);
             label2.TabIndex = 47;
@@ -178,7 +177,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(46, 15);
+            label1.Location = new Point(70, 80);
             label1.Name = "label1";
             label1.Size = new Size(93, 25);
             label1.TabIndex = 48;
@@ -187,7 +186,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(46, 78);
+            label3.Location = new Point(70, 143);
             label3.Name = "label3";
             label3.Size = new Size(99, 25);
             label3.TabIndex = 49;
@@ -196,7 +195,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(46, 140);
+            label4.Location = new Point(70, 205);
             label4.Name = "label4";
             label4.Size = new Size(185, 25);
             label4.TabIndex = 50;
@@ -205,7 +204,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(46, 202);
+            label5.Location = new Point(70, 267);
             label5.Name = "label5";
             label5.Size = new Size(61, 25);
             label5.TabIndex = 51;
@@ -214,7 +213,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(469, 78);
+            label6.Location = new Point(488, 143);
             label6.Name = "label6";
             label6.Size = new Size(144, 25);
             label6.TabIndex = 52;
@@ -223,7 +222,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(469, 140);
+            label7.Location = new Point(488, 205);
             label7.Name = "label7";
             label7.Size = new Size(71, 25);
             label7.TabIndex = 53;
@@ -232,7 +231,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(746, 202);
+            label8.Location = new Point(761, 267);
             label8.Name = "label8";
             label8.Size = new Size(157, 25);
             label8.TabIndex = 54;
@@ -241,7 +240,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(553, 202);
+            label9.Location = new Point(572, 267);
             label9.Name = "label9";
             label9.Size = new Size(75, 25);
             label9.TabIndex = 55;
@@ -254,18 +253,18 @@
             dgvBooking.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvBooking.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvBooking.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvBooking.Location = new Point(12, 321);
+            dgvBooking.Location = new Point(12, 416);
             dgvBooking.Name = "dgvBooking";
             dgvBooking.ReadOnly = true;
             dgvBooking.RowHeadersWidth = 51;
-            dgvBooking.Size = new Size(1004, 332);
+            dgvBooking.Size = new Size(1004, 237);
             dgvBooking.TabIndex = 56;
             dgvBooking.CellClick += dgvBooking_CellClick;
             // 
             // btnAdd
             // 
             btnAdd.BackColor = Color.Lime;
-            btnAdd.Location = new Point(371, 277);
+            btnAdd.Location = new Point(313, 358);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(94, 38);
             btnAdd.TabIndex = 57;
@@ -276,7 +275,7 @@
             // btnEdit
             // 
             btnEdit.BackColor = Color.Aqua;
-            btnEdit.Location = new Point(471, 277);
+            btnEdit.Location = new Point(435, 358);
             btnEdit.Name = "btnEdit";
             btnEdit.Size = new Size(94, 38);
             btnEdit.TabIndex = 58;
@@ -287,7 +286,7 @@
             // btnDelete
             // 
             btnDelete.BackColor = Color.Red;
-            btnDelete.Location = new Point(571, 277);
+            btnDelete.Location = new Point(553, 358);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(94, 38);
             btnDelete.TabIndex = 59;
@@ -298,7 +297,7 @@
             // btnClear
             // 
             btnClear.BackColor = Color.Silver;
-            btnClear.Location = new Point(913, 26);
+            btnClear.Location = new Point(791, 21);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(94, 38);
             btnClear.TabIndex = 60;
@@ -310,28 +309,17 @@
             // 
             label10.AutoSize = true;
             label10.Font = new Font("Leelawadee UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.Location = new Point(358, 3);
+            label10.Location = new Point(131, 25);
             label10.Name = "label10";
-            label10.Size = new Size(207, 23);
+            label10.Size = new Size(64, 23);
             label10.TabIndex = 63;
-            label10.Text = "ชื่อแพคเกจที่ต้องการค้นหา";
-            // 
-            // btnSearch
-            // 
-            btnSearch.BackColor = SystemColors.ActiveCaption;
-            btnSearch.Location = new Point(836, 27);
-            btnSearch.Name = "btnSearch";
-            btnSearch.Size = new Size(71, 36);
-            btnSearch.TabIndex = 62;
-            btnSearch.Text = "ตกลง";
-            btnSearch.UseVisualStyleBackColor = false;
-            btnSearch.Click += btnSearch_Click;
+            label10.Text = "ค้นหา :";
             // 
             // txtSearch
             // 
-            txtSearch.Location = new Point(415, 29);
+            txtSearch.Location = new Point(201, 25);
             txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(415, 31);
+            txtSearch.Size = new Size(584, 31);
             txtSearch.TabIndex = 61;
             txtSearch.TextChanged += txtSearch_TextChanged;
             // 
@@ -341,7 +329,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1028, 665);
             Controls.Add(label10);
-            Controls.Add(btnSearch);
             Controls.Add(txtSearch);
             Controls.Add(btnClear);
             Controls.Add(btnDelete);
@@ -409,7 +396,6 @@
         private Button btnDelete;
         private Button btnClear;
         private Label label10;
-        private Button btnSearch;
         private TextBox txtSearch;
     }
 }

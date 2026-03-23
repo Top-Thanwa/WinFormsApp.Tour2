@@ -193,10 +193,6 @@ namespace WinFormsApp.Tour
             }
         }
 
-        private void btnOK_Click(object sender, EventArgs e)
-        {
-            SearchProgram(txtSearch.Text);
-        }
 
         private void dgvProgram_CellClick(object sender, DataGridViewCellEventArgs e)
         {

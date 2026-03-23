@@ -143,10 +143,6 @@ namespace WinFormsApp.Tour
             }
         }
 
-        private void btnOK_Click(object sender, EventArgs e)
-        {
-            SearchCountry(txtSearch.Text);
-        }
 
         private void btnDelete_Click(object sender, EventArgs e)
         {

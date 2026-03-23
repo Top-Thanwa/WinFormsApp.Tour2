@@ -285,10 +285,6 @@ namespace WinFormsApp.Tour
             }
         }
 
-        private void btnSearch_Click(object sender, EventArgs e)
-        {
-            SearchPackage(txtSearch.Text);
-        }
 
         private void btnClear_Click(object sender, EventArgs e)
         {

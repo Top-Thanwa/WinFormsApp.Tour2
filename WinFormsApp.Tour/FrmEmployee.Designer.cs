@@ -38,7 +38,6 @@
             txtSearch = new TextBox();
             txtEmpMail = new TextBox();
             txtEmpName = new TextBox();
-            btnOK = new Button();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -50,7 +49,7 @@
             // btnAdd
             // 
             btnAdd.BackColor = Color.Lime;
-            btnAdd.Location = new Point(23, 352);
+            btnAdd.Location = new Point(377, 277);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(94, 38);
             btnAdd.TabIndex = 0;
@@ -61,7 +60,7 @@
             // btnEdit
             // 
             btnEdit.BackColor = Color.Aqua;
-            btnEdit.Location = new Point(148, 352);
+            btnEdit.Location = new Point(503, 277);
             btnEdit.Name = "btnEdit";
             btnEdit.Size = new Size(94, 38);
             btnEdit.TabIndex = 1;
@@ -72,7 +71,7 @@
             // btnDelete
             // 
             btnDelete.BackColor = Color.Red;
-            btnDelete.Location = new Point(273, 352);
+            btnDelete.Location = new Point(638, 277);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(94, 38);
             btnDelete.TabIndex = 2;
@@ -83,7 +82,7 @@
             // btnClear
             // 
             btnClear.BackColor = Color.Silver;
-            btnClear.Location = new Point(148, 424);
+            btnClear.Location = new Point(868, 22);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(94, 38);
             btnClear.TabIndex = 3;
@@ -94,18 +93,18 @@
             // dgvEmployee
             // 
             dgvEmployee.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            dgvEmployee.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
+            dgvEmployee.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvEmployee.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvEmployee.Location = new Point(457, 103);
+            dgvEmployee.Location = new Point(53, 332);
             dgvEmployee.Name = "dgvEmployee";
             dgvEmployee.RowHeadersWidth = 51;
-            dgvEmployee.Size = new Size(622, 429);
+            dgvEmployee.Size = new Size(979, 239);
             dgvEmployee.TabIndex = 4;
             dgvEmployee.CellClick += dgvEmployee_CellClick;
             // 
             // txtEmpID
             // 
-            txtEmpID.Location = new Point(148, 127);
+            txtEmpID.Location = new Point(390, 78);
             txtEmpID.Name = "txtEmpID";
             txtEmpID.ReadOnly = true;
             txtEmpID.Size = new Size(76, 31);
@@ -113,48 +112,37 @@
             // 
             // txtEmpPhone
             // 
-            txtEmpPhone.Location = new Point(148, 224);
+            txtEmpPhone.Location = new Point(390, 175);
             txtEmpPhone.Name = "txtEmpPhone";
-            txtEmpPhone.Size = new Size(237, 31);
+            txtEmpPhone.Size = new Size(383, 31);
             txtEmpPhone.TabIndex = 6;
             // 
             // txtSearch
             // 
-            txtSearch.Location = new Point(534, 44);
+            txtSearch.Location = new Point(186, 26);
             txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(439, 31);
+            txtSearch.Size = new Size(664, 31);
             txtSearch.TabIndex = 7;
             txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // txtEmpMail
             // 
-            txtEmpMail.Location = new Point(148, 277);
+            txtEmpMail.Location = new Point(390, 228);
             txtEmpMail.Name = "txtEmpMail";
-            txtEmpMail.Size = new Size(237, 31);
+            txtEmpMail.Size = new Size(383, 31);
             txtEmpMail.TabIndex = 8;
             // 
             // txtEmpName
             // 
-            txtEmpName.Location = new Point(148, 174);
+            txtEmpName.Location = new Point(390, 125);
             txtEmpName.Name = "txtEmpName";
-            txtEmpName.Size = new Size(237, 31);
+            txtEmpName.Size = new Size(383, 31);
             txtEmpName.TabIndex = 9;
-            // 
-            // btnOK
-            // 
-            btnOK.BackColor = SystemColors.ActiveCaption;
-            btnOK.Location = new Point(979, 42);
-            btnOK.Name = "btnOK";
-            btnOK.Size = new Size(100, 35);
-            btnOK.TabIndex = 10;
-            btnOK.Text = "ตกลง";
-            btnOK.UseVisualStyleBackColor = false;
-            btnOK.Click += btnOK_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(467, 47);
+            label1.Location = new Point(100, 29);
             label1.Name = "label1";
             label1.Size = new Size(61, 25);
             label1.TabIndex = 11;
@@ -163,7 +151,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(37, 127);
+            label2.Location = new Point(279, 78);
             label2.Name = "label2";
             label2.Size = new Size(100, 25);
             label2.TabIndex = 12;
@@ -172,7 +160,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(67, 174);
+            label3.Location = new Point(309, 125);
             label3.Name = "label3";
             label3.Size = new Size(70, 25);
             label3.TabIndex = 13;
@@ -181,7 +169,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(33, 227);
+            label4.Location = new Point(275, 178);
             label4.Name = "label4";
             label4.Size = new Size(104, 25);
             label4.TabIndex = 14;
@@ -190,7 +178,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(80, 277);
+            label5.Location = new Point(322, 228);
             label5.Name = "label5";
             label5.Size = new Size(57, 25);
             label5.TabIndex = 15;
@@ -200,13 +188,12 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1091, 562);
+            ClientSize = new Size(1091, 583);
             Controls.Add(label5);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(btnOK);
             Controls.Add(txtEmpName);
             Controls.Add(txtEmpMail);
             Controls.Add(txtSearch);
@@ -240,7 +227,6 @@
         private TextBox txtSearch;
         private TextBox txtEmpMail;
         private TextBox txtEmpName;
-        private Button btnOK;
         private Label label1;
         private Label label2;
         private Label label3;

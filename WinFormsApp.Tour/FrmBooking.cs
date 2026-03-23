@@ -329,10 +329,6 @@ namespace WinFormsApp.Tour
             }
         }
 
-        private void btnSearch_Click(object sender, EventArgs e)
-        {
-            Search(txtSearch.Text);
-        }
 
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {

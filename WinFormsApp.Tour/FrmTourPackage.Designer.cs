@@ -35,7 +35,6 @@
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
-            btnSearch = new Button();
             txtSingle = new TextBox();
             txtChild = new TextBox();
             txtSearch = new TextBox();
@@ -63,7 +62,7 @@
             // 
             // txtSeat
             // 
-            txtSeat.Location = new Point(192, 238);
+            txtSeat.Location = new Point(354, 261);
             txtSeat.Name = "txtSeat";
             txtSeat.Size = new Size(69, 31);
             txtSeat.TabIndex = 51;
@@ -71,7 +70,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(82, 238);
+            label6.Location = new Point(244, 261);
             label6.Name = "label6";
             label6.Size = new Size(93, 25);
             label6.TabIndex = 50;
@@ -80,7 +79,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(104, 196);
+            label5.Location = new Point(266, 219);
             label5.Name = "label5";
             label5.Size = new Size(71, 25);
             label5.TabIndex = 49;
@@ -89,7 +88,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(91, 146);
+            label4.Location = new Point(253, 169);
             label4.Name = "label4";
             label4.Size = new Size(84, 25);
             label4.TabIndex = 48;
@@ -98,7 +97,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(69, 102);
+            label3.Location = new Point(231, 125);
             label3.Name = "label3";
             label3.Size = new Size(106, 25);
             label3.TabIndex = 47;
@@ -107,7 +106,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(85, 50);
+            label2.Location = new Point(247, 73);
             label2.Name = "label2";
             label2.Size = new Size(101, 25);
             label2.TabIndex = 46;
@@ -116,55 +115,44 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(506, 46);
+            label1.Location = new Point(138, 21);
             label1.Name = "label1";
             label1.Size = new Size(61, 25);
             label1.TabIndex = 45;
             label1.Text = "ค้นหา :";
             // 
-            // btnSearch
-            // 
-            btnSearch.BackColor = SystemColors.ActiveCaption;
-            btnSearch.Location = new Point(960, 44);
-            btnSearch.Name = "btnSearch";
-            btnSearch.Size = new Size(100, 35);
-            btnSearch.TabIndex = 44;
-            btnSearch.Text = "ตกลง";
-            btnSearch.UseVisualStyleBackColor = false;
-            btnSearch.Click += btnSearch_Click;
-            // 
             // txtSingle
             // 
-            txtSingle.Location = new Point(192, 102);
+            txtSingle.Location = new Point(354, 125);
             txtSingle.Name = "txtSingle";
             txtSingle.Size = new Size(127, 31);
             txtSingle.TabIndex = 43;
             // 
             // txtChild
             // 
-            txtChild.Location = new Point(192, 196);
+            txtChild.Location = new Point(354, 219);
             txtChild.Name = "txtChild";
             txtChild.Size = new Size(127, 31);
             txtChild.TabIndex = 42;
             // 
             // txtSearch
             // 
-            txtSearch.Location = new Point(583, 46);
+            txtSearch.Location = new Point(205, 21);
             txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(371, 31);
+            txtSearch.Size = new Size(635, 31);
             txtSearch.TabIndex = 41;
             txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // txtDouble
             // 
-            txtDouble.Location = new Point(192, 146);
+            txtDouble.Location = new Point(354, 169);
             txtDouble.Name = "txtDouble";
             txtDouble.Size = new Size(127, 31);
             txtDouble.TabIndex = 40;
             // 
             // txtPackageID
             // 
-            txtPackageID.Location = new Point(192, 49);
+            txtPackageID.Location = new Point(354, 72);
             txtPackageID.Name = "txtPackageID";
             txtPackageID.ReadOnly = true;
             txtPackageID.Size = new Size(80, 31);
@@ -173,19 +161,19 @@
             // dgvPackage
             // 
             dgvPackage.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            dgvPackage.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
+            dgvPackage.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvPackage.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvPackage.Location = new Point(506, 91);
+            dgvPackage.Location = new Point(45, 471);
             dgvPackage.Name = "dgvPackage";
             dgvPackage.RowHeadersWidth = 51;
-            dgvPackage.Size = new Size(569, 573);
+            dgvPackage.Size = new Size(1015, 220);
             dgvPackage.TabIndex = 38;
             dgvPackage.CellClick += dgvPackage_CellClick;
             // 
             // btnClear
             // 
             btnClear.BackColor = Color.Silver;
-            btnClear.Location = new Point(192, 656);
+            btnClear.Location = new Point(856, 17);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(94, 38);
             btnClear.TabIndex = 37;
@@ -196,7 +184,7 @@
             // btnDelete
             // 
             btnDelete.BackColor = Color.Red;
-            btnDelete.Location = new Point(322, 595);
+            btnDelete.Location = new Point(597, 416);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(94, 38);
             btnDelete.TabIndex = 36;
@@ -207,7 +195,7 @@
             // btnEdit
             // 
             btnEdit.BackColor = Color.Aqua;
-            btnEdit.Location = new Point(192, 595);
+            btnEdit.Location = new Point(458, 416);
             btnEdit.Name = "btnEdit";
             btnEdit.Size = new Size(94, 38);
             btnEdit.TabIndex = 35;
@@ -218,7 +206,7 @@
             // btnAdd
             // 
             btnAdd.BackColor = Color.Lime;
-            btnAdd.Location = new Point(69, 595);
+            btnAdd.Location = new Point(321, 416);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(94, 38);
             btnAdd.TabIndex = 34;
@@ -229,7 +217,7 @@
             // cboProgram
             // 
             cboProgram.FormattingEnabled = true;
-            cboProgram.Location = new Point(192, 289);
+            cboProgram.Location = new Point(354, 312);
             cboProgram.Name = "cboProgram";
             cboProgram.Size = new Size(208, 33);
             cboProgram.TabIndex = 52;
@@ -237,7 +225,7 @@
             // cboEmployee
             // 
             cboEmployee.FormattingEnabled = true;
-            cboEmployee.Location = new Point(192, 339);
+            cboEmployee.Location = new Point(354, 362);
             cboEmployee.Name = "cboEmployee";
             cboEmployee.Size = new Size(208, 33);
             cboEmployee.TabIndex = 53;
@@ -245,7 +233,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(60, 289);
+            label7.Location = new Point(222, 312);
             label7.Name = "label7";
             label7.Size = new Size(115, 25);
             label7.TabIndex = 54;
@@ -254,7 +242,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(82, 339);
+            label8.Location = new Point(244, 362);
             label8.Name = "label8";
             label8.Size = new Size(93, 25);
             label8.TabIndex = 55;
@@ -262,28 +250,28 @@
             // 
             // dtpStart
             // 
-            dtpStart.Location = new Point(192, 389);
+            dtpStart.Location = new Point(630, 156);
             dtpStart.Name = "dtpStart";
             dtpStart.Size = new Size(250, 31);
             dtpStart.TabIndex = 56;
             // 
             // dtpEnd
             // 
-            dtpEnd.Location = new Point(192, 435);
+            dtpEnd.Location = new Point(630, 226);
             dtpEnd.Name = "dtpEnd";
             dtpEnd.Size = new Size(250, 31);
             dtpEnd.TabIndex = 57;
             // 
             // dtpSaleStart
             // 
-            dtpSaleStart.Location = new Point(192, 487);
+            dtpSaleStart.Location = new Point(630, 295);
             dtpSaleStart.Name = "dtpSaleStart";
             dtpSaleStart.Size = new Size(250, 31);
             dtpSaleStart.TabIndex = 58;
             // 
             // dtpSaleEnd
             // 
-            dtpSaleEnd.Location = new Point(192, 534);
+            dtpSaleEnd.Location = new Point(630, 364);
             dtpSaleEnd.Name = "dtpSaleEnd";
             dtpSaleEnd.Size = new Size(250, 31);
             dtpSaleEnd.TabIndex = 59;
@@ -291,7 +279,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(53, 395);
+            label9.Location = new Point(614, 131);
             label9.Name = "label9";
             label9.Size = new Size(122, 25);
             label9.TabIndex = 60;
@@ -300,7 +288,7 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.Location = new Point(103, 441);
+            label10.Location = new Point(614, 198);
             label10.Name = "label10";
             label10.Size = new Size(72, 25);
             label10.TabIndex = 61;
@@ -309,7 +297,7 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(56, 492);
+            label11.Location = new Point(614, 267);
             label11.Name = "label11";
             label11.Size = new Size(119, 25);
             label11.TabIndex = 62;
@@ -318,7 +306,7 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(85, 539);
+            label12.Location = new Point(614, 336);
             label12.Name = "label12";
             label12.Size = new Size(90, 25);
             label12.TabIndex = 63;
@@ -348,7 +336,6 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(btnSearch);
             Controls.Add(txtSingle);
             Controls.Add(txtChild);
             Controls.Add(txtSearch);
@@ -379,7 +366,6 @@
         private Label label3;
         private Label label2;
         private Label label1;
-        private Button btnSearch;
         private TextBox txtSingle;
         private TextBox txtChild;
         private TextBox txtSearch;

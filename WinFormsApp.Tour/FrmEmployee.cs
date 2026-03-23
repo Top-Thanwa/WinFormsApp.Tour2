@@ -177,10 +177,7 @@ namespace WinFormsApp.Tour
             txtEmpMail.Clear();
         }
 
-        private void btnOK_Click(object sender, EventArgs e)
-        {
-            SearchEmployee(txtSearch.Text);
-        }
+
 
         private void btnEdit_Click(object sender, EventArgs e)
         {
